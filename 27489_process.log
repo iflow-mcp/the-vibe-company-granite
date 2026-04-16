@@ -1,0 +1,3 @@
+[2026-04-16 03:57:12] [成功] 获取项目: Fork成功，仓库已克隆到 /app/auto-mcp-upload/data/27489
+[2026-04-16 03:57:36] [成功] 阅读代码: Node.js项目，支持stdio/HTTP协议，符合npm合规政策
+[2026-04-16 04:01:01] [成功] 本地测试: 测试通过，检测到11个工具，命令: node dist/index.js mcp --vault /root/.granite --transport stdio
